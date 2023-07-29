@@ -9,3 +9,6 @@ Dado lo anterior, el equipo Consultor de Auditoría en Marketing recomienda ampl
 [BERMER](https://bermer.es/)
 [BURGOS24H](https://burgos24h.com/)
 [CADIZ](https://cadiz24h.com/)
+[CORDOBA](https://cordoba24h.com/)
+[DIRIOALBA](https://diarioalbacete.com/)
+[DIARIODEJE](https://eldiariodejerez.com/)
